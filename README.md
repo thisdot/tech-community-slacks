@@ -422,7 +422,8 @@ From Alaska, Hawaii and Washington down to California there are several local ch
 
 ### 🇿🇦 South Africa
 
-- South African Tech Community - [ZATech Slack](https://zatech.co.za/)
+- [Lekker Tech](https://lekkertech.org.za) - A relaxed space for South African tech workers, wherever they are in the world, to connect, socialise, and support one another.
+- [ZATech Slack](https://zatech.co.za/) - ZATech is a community for those working in and around South African tech to gather, share and learn from each other.
 
 ### 🇷🇸 Serbia
 
