@@ -598,6 +598,7 @@ Below are some other interesting Slack channels for different technologies and p
 - [LeadDev](theleaddeveloper.slack.com)
 - [CTO Craft](https://ctocraft.com)
 - [TechYeet](techyeet.slack.com) - TechYeet is an invite-only slack community that brings members together for fun to see what innovative ideas and professional opportunities ensue.
+- [FinOps Weekly](https://join.slack.com/t/finopsweekly/shared_invite/zt-3pfhfat8l-~LgZCTy~1YtK8BZ87_ySPw)
 
 ## Blogging
 
