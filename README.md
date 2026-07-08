@@ -192,6 +192,7 @@ Local Slack channels in Arizona, New Mexico, Oklahoma, Texas:
 
 - AZ - [AZ WebDevs](https://azwebdevs.org/signin)
 - NM - [Tech Community of New Mexico](http://techcommunityofnm.org/)
+        [ChileSec](https://chilesec.slack.com/join/shared_invite/zt-1zuqmhnjo-ZuoBLtdmdH05s_yQ3LE6Zw#/shared-invite/email)
 - OK - [Techlahoma](http://slack.techlahoma.org/)
 - TX - **in Texas we have:**
   - [Weird Swift ATX](https://weirdswiftslack.mybluemix.net/)
