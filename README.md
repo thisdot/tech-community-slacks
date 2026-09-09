@@ -537,6 +537,7 @@ Below are some other interesting Slack channels for different technologies and p
 
 ## General Dev
 
+- [Antiburn — AI Coding Workflows](https://antiburn.ai/slack)
 - [CodeBuddies](https://codebuddiesmeet.herokuapp.com)
 - [CodeNewbie](http://bit.ly/CodeNewbieSlack)
 - [CodingBlocks](https://codingblocks.slack.com/)
